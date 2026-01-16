@@ -1,0 +1,15 @@
+﻿<Window x:Class="SMTWpfTest.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SMTWpfTest"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="CheckCardIn" Content="Check Card In" HorizontalAlignment="Left" Height="60" Margin="57,157,0,0" VerticalAlignment="Top" Width="129" Click="click_checkcardin"/>
+        <Button x:Name="Payment" Content="Payment" HorizontalAlignment="Left" Height="60" Margin="280,157,0,0" VerticalAlignment="Top" Width="120" Click="click_payment"/>
+        <TextBox x:Name="massageBox" HorizontalAlignment="Left" Height="84" Margin="57,264,0,0" TextWrapping="Wrap" Text="상태정보" VerticalAlignment="Top" Width="654"/>
+        <Button x:Name="CloseSMTWpfApp" Content="Close 타프로그램" HorizontalAlignment="Left" Height="60" Margin="515,157,0,0" VerticalAlignment="Top" Width="120" Click="click_closeOther"/>
+    </Grid>
+</Window>
